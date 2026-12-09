@@ -100,5 +100,5 @@ Excel (Pivot Tables, Charts) • Power BI (DAX, Time Intelligence, Slicers) • 
 ## 📬 Contact
 
 - GitHub: [naushadalam725807-dotcom](https://github.com/naushadalam725807-dotcom)
-- LinkedIn: *(add your link)*
-- Email: *(add your email)*
+- LinkedIn: *(https://www.linkedin.com/in/naushad-alam-68a14432a)*
+- Email: *(naushadalam725807@gmail.com)*
